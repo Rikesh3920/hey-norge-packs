@@ -1,0 +1,464 @@
+{
+ "version": "2026-12-02",
+ "parts": [
+  "ui",
+  "general",
+  "restaurant",
+  "cleaning",
+  "care",
+  "construction",
+  "nursing"
+ ],
+ "langs": {
+  "uk": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 733390
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 451906
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 49955
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 36711
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 36906
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 33485
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 34877
+   }
+  },
+  "pl": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 555295
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 344527
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 37932
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 27519
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 27909
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 25563
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 26582
+   }
+  },
+  "ar": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 661916
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 408973
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 45290
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 32970
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 33309
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 30323
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 31541
+   }
+  },
+  "lt": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 550453
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 344287
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 38437
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 27637
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 27972
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 25615
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 26443
+   }
+  },
+  "so": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 561952
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 351335
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 38429
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 27829
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 28646
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 25585
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 27103
+   }
+  },
+  "ti": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 717687
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 462771
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 49722
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 37134
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 36003
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 35692
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 35783
+   }
+  },
+  "am": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 705156
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 430989
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 47792
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 34893
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 35232
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 32352
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 33142
+   }
+  },
+  "ur": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 706384
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 434626
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 47773
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 35159
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 36442
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 31363
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 32858
+   }
+  },
+  "hi": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 923337
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 555457
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 60875
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 44599
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 46112
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 40241
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 42212
+   }
+  },
+  "ne": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 930042
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 538657
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 61167
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 44055
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 46400
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 40520
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 43010
+   }
+  },
+  "tr": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 551754
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 338698
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 38008
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 27164
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 27665
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 24945
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 25916
+   }
+  },
+  "tl": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 586135
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 356529
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 39098
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 28478
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 28985
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 26192
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 27248
+   }
+  },
+  "prs": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 702469
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 419485
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 47820
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 34615
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 35156
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 31015
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 32161
+   }
+  },
+  "ru": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 754627
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 461123
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 51009
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 36538
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 37027
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 34301
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 36201
+   }
+  },
+  "ro": {
+   "ui": {
+    "texts": 6007,
+    "bytes": 559418
+   },
+   "general": {
+    "texts": 9475,
+    "bytes": 343317
+   },
+   "restaurant": {
+    "texts": 798,
+    "bytes": 38017
+   },
+   "cleaning": {
+    "texts": 520,
+    "bytes": 27759
+   },
+   "care": {
+    "texts": 520,
+    "bytes": 28066
+   },
+   "construction": {
+    "texts": 578,
+    "bytes": 25538
+   },
+   "nursing": {
+    "texts": 530,
+    "bytes": 26781
+   }
+  }
+ }
+}
