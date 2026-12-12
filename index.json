@@ -653,67 +653,67 @@
   "ne": {
    "ui": {
     "texts": 16165,
-    "bytes": 2385102
+    "bytes": 2386954
    },
    "general": {
     "texts": 11484,
-    "bytes": 765010
+    "bytes": 766001
    },
    "restaurant": {
     "texts": 861,
-    "bytes": 74203
+    "bytes": 81936
    },
    "cleaning": {
     "texts": 551,
-    "bytes": 52038
+    "bytes": 55463
    },
    "care": {
     "texts": 550,
-    "bytes": 54360
+    "bytes": 57687
    },
    "construction": {
     "texts": 608,
-    "bytes": 48340
+    "bytes": 48343
    },
    "nursing": {
     "texts": 560,
-    "bytes": 50960
+    "bytes": 56552
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 53276
+    "bytes": 53263
    },
    "hotel": {
     "texts": 389,
-    "bytes": 48232
+    "bytes": 48332
    },
    "shop": {
     "texts": 406,
-    "bytes": 50463
+    "bytes": 50537
    },
    "hair": {
     "texts": 352,
-    "bytes": 44068
+    "bytes": 44084
    },
    "warehouse": {
     "texts": 506,
-    "bytes": 62782
+    "bytes": 62827
    },
    "driver": {
     "texts": 476,
-    "bytes": 59316
+    "bytes": 59344
    },
    "mechanic": {
     "texts": 481,
-    "bytes": 61824
+    "bytes": 61827
    },
    "factory": {
     "texts": 409,
-    "bytes": 50270
+    "bytes": 50373
    },
    "farm": {
     "texts": 345,
-    "bytes": 40749
+    "bytes": 40750
    },
    "office": {
     "texts": 353,
