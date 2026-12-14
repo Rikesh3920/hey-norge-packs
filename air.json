@@ -1,5 +1,5 @@
 {
-  "note": "ON AIR: choose what is live in Hey Norge true = on, false = off. Save, then run npm run packs (or edit air.json on GitHub). Phones follow the next time the app starts. English and Norsk are always on. Anything missing here stays on.",
+  "note": "ON AIR: choose what is live in Hey Norge true = on, false = off. Save, then run npm run packs (or edit air.json on GitHub). Phones follow the next time the app starts. English and Norsk are always on. A job or language set to false is hidden, but people who already chose it keep it. Anything missing here stays on.",
   "features": {
     "words1000": true,
     "wordsAround": true,
@@ -24,8 +24,7 @@
     "dailyPopup": true,
     "recipes": true,
     "fagbrevTab": true,
-    "nynorsk": true,
-    "jobs": true
+    "nynorsk": true
   },
   "languages": {
     "uk": false,
@@ -49,7 +48,7 @@
     "care": true,
     "kindergarten": false,
     "restaurant": true,
-    "hotel": true,
+    "hotel": false,
     "cleaning": true,
     "shop": false,
     "hair": false,
@@ -59,7 +58,8 @@
     "mechanic": false,
     "factory": false,
     "farm": false,
-    "office": false
+    "office": false,
+    "general": true
   },
   "help": {
     "words1000": "Learn: 3,000 words",
@@ -85,7 +85,6 @@
     "dailyPopup": "Home: the daily pop-up",
     "recipes": "My job (kitchen): the recipes",
     "fagbrevTab": "The Fagbrev tab",
-    "jobs": "My job: the Jobs section",
     "uk": "Українська (Ukrainian)",
     "pl": "Polski (Polish)",
     "ar": "العربية (Arabic)",
@@ -102,20 +101,21 @@
     "ru": "Русский (Russian)",
     "ro": "Română (Romanian)",
     "nynorsk": "Learn: the nynorsk starter course (Grammar, from A2, and in I'm learning)",
-    "nursing": "My job (Health and care): Nurse",
-    "care": "My job (Health and care): Care worker",
-    "kindergarten": "My job (Health and care): Kindergarten assistant",
-    "restaurant": "My job (Hospitality and food): Restaurant & kitchen",
-    "hotel": "My job (Hospitality and food): Hotel and reception",
-    "cleaning": "My job (Service and sales): Cleaning (renhold)",
-    "shop": "My job (Service and sales): Shop and supermarket",
-    "hair": "My job (Service and sales): Hairdresser and beauty",
-    "warehouse": "My job (Transport and logistics): Warehouse and logistics",
-    "driver": "My job (Transport and logistics): Driver",
-    "construction": "My job (Building and technical): Construction",
-    "mechanic": "My job (Building and technical): Mechanic and car workshop",
-    "factory": "My job (Production and nature): Fish and food factory",
-    "farm": "My job (Production and nature): Farm and greenhouse",
-    "office": "My job (Office and IT): Office and IT"
+    "nursing": "Job: Nurse",
+    "care": "Job: Care worker",
+    "kindergarten": "Job: Kindergarten assistant",
+    "restaurant": "Job: Restaurant & kitchen",
+    "hotel": "Job: Hotel and reception",
+    "cleaning": "Job: Cleaning",
+    "shop": "Job: Shop and supermarket",
+    "hair": "Job: Hairdresser and beauty",
+    "warehouse": "Job: Warehouse and logistics",
+    "driver": "Job: Driver",
+    "construction": "Job: Construction",
+    "mechanic": "Job: Mechanic and car workshop",
+    "factory": "Job: Fish and food factory",
+    "farm": "Job: Farm and greenhouse",
+    "office": "Job: Office and IT",
+    "general": "Job: Working life (words for any workplace)"
   }
 }
