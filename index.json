@@ -22,8 +22,8 @@
  "langs": {
   "uk": {
    "ui": {
-    "texts": 17861,
-    "bytes": 2203914
+    "texts": 17884,
+    "bytes": 2206045
    },
    "general": {
     "texts": 11484,
@@ -92,12 +92,12 @@
   },
   "pl": {
    "ui": {
-    "texts": 17861,
-    "bytes": 1671262
+    "texts": 17884,
+    "bytes": 1672819
    },
    "general": {
     "texts": 11484,
-    "bytes": 483735
+    "bytes": 483734
    },
    "restaurant": {
     "texts": 861,
@@ -162,12 +162,12 @@
   },
   "ar": {
    "ui": {
-    "texts": 17861,
-    "bytes": 2012054
+    "texts": 17884,
+    "bytes": 2013859
    },
    "general": {
     "texts": 11484,
-    "bytes": 574543
+    "bytes": 574546
    },
    "restaurant": {
     "texts": 861,
@@ -232,8 +232,8 @@
   },
   "lt": {
    "ui": {
-    "texts": 17861,
-    "bytes": 1677422
+    "texts": 17884,
+    "bytes": 1679030
    },
    "general": {
     "texts": 11484,
@@ -302,8 +302,8 @@
   },
   "so": {
    "ui": {
-    "texts": 17861,
-    "bytes": 1683694
+    "texts": 17884,
+    "bytes": 1685321
    },
    "general": {
     "texts": 11484,
@@ -372,12 +372,12 @@
   },
   "ti": {
    "ui": {
-    "texts": 17861,
-    "bytes": 2179229
+    "texts": 17884,
+    "bytes": 2181157
    },
    "general": {
     "texts": 11484,
-    "bytes": 641715
+    "bytes": 641712
    },
    "restaurant": {
     "texts": 861,
@@ -442,12 +442,12 @@
   },
   "am": {
    "ui": {
-    "texts": 17861,
-    "bytes": 2127235
+    "texts": 17884,
+    "bytes": 2129228
    },
    "general": {
     "texts": 11484,
-    "bytes": 604874
+    "bytes": 604871
    },
    "restaurant": {
     "texts": 861,
@@ -512,8 +512,8 @@
   },
   "ur": {
    "ui": {
-    "texts": 17861,
-    "bytes": 2113966
+    "texts": 17884,
+    "bytes": 2115927
    },
    "general": {
     "texts": 11484,
@@ -582,8 +582,8 @@
   },
   "hi": {
    "ui": {
-    "texts": 17861,
-    "bytes": 2761581
+    "texts": 17884,
+    "bytes": 2764021
    },
    "general": {
     "texts": 11484,
@@ -652,8 +652,8 @@
   },
   "ne": {
    "ui": {
-    "texts": 17861,
-    "bytes": 2749978
+    "texts": 17884,
+    "bytes": 2752661
    },
    "general": {
     "texts": 11484,
@@ -722,12 +722,12 @@
   },
   "tr": {
    "ui": {
-    "texts": 17861,
-    "bytes": 1673943
+    "texts": 17884,
+    "bytes": 1675490
    },
    "general": {
     "texts": 11484,
-    "bytes": 475895
+    "bytes": 475893
    },
    "restaurant": {
     "texts": 861,
@@ -792,8 +792,8 @@
   },
   "tl": {
    "ui": {
-    "texts": 17861,
-    "bytes": 1748923
+    "texts": 17884,
+    "bytes": 1750572
    },
    "general": {
     "texts": 11484,
@@ -862,8 +862,8 @@
   },
   "prs": {
    "ui": {
-    "texts": 17861,
-    "bytes": 2094801
+    "texts": 17884,
+    "bytes": 2096831
    },
    "general": {
     "texts": 11484,
@@ -932,8 +932,8 @@
   },
   "ru": {
    "ui": {
-    "texts": 17861,
-    "bytes": 2263036
+    "texts": 17884,
+    "bytes": 2265212
    },
    "general": {
     "texts": 11484,
@@ -1002,8 +1002,8 @@
   },
   "ro": {
    "ui": {
-    "texts": 17861,
-    "bytes": 1691667
+    "texts": 17884,
+    "bytes": 1693240
    },
    "general": {
     "texts": 11484,
