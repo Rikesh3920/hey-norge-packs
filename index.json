@@ -22,8 +22,8 @@
  "langs": {
   "uk": {
    "ui": {
-    "texts": 17455,
-    "bytes": 2118994
+    "texts": 17461,
+    "bytes": 2119304
    },
    "general": {
     "texts": 11484,
@@ -92,8 +92,8 @@
   },
   "pl": {
    "ui": {
-    "texts": 17455,
-    "bytes": 1608551
+    "texts": 17461,
+    "bytes": 1608761
    },
    "general": {
     "texts": 11484,
@@ -162,8 +162,8 @@
   },
   "ar": {
    "ui": {
-    "texts": 17455,
-    "bytes": 1932229
+    "texts": 17461,
+    "bytes": 1932473
    },
    "general": {
     "texts": 11484,
@@ -232,8 +232,8 @@
   },
   "lt": {
    "ui": {
-    "texts": 17455,
-    "bytes": 1612414
+    "texts": 17461,
+    "bytes": 1612659
    },
    "general": {
     "texts": 11484,
@@ -302,8 +302,8 @@
   },
   "so": {
    "ui": {
-    "texts": 17455,
-    "bytes": 1622713
+    "texts": 17461,
+    "bytes": 1622914
    },
    "general": {
     "texts": 11484,
@@ -372,8 +372,8 @@
   },
   "ti": {
    "ui": {
-    "texts": 17455,
-    "bytes": 2097092
+    "texts": 17461,
+    "bytes": 2097356
    },
    "general": {
     "texts": 11484,
@@ -442,8 +442,8 @@
   },
   "am": {
    "ui": {
-    "texts": 17455,
-    "bytes": 2044546
+    "texts": 17461,
+    "bytes": 2044846
    },
    "general": {
     "texts": 11484,
@@ -512,8 +512,8 @@
   },
   "ur": {
    "ui": {
-    "texts": 17455,
-    "bytes": 2033738
+    "texts": 17461,
+    "bytes": 2033974
    },
    "general": {
     "texts": 11484,
@@ -582,8 +582,8 @@
   },
   "hi": {
    "ui": {
-    "texts": 17455,
-    "bytes": 2658984
+    "texts": 17461,
+    "bytes": 2659322
    },
    "general": {
     "texts": 11484,
@@ -652,8 +652,8 @@
   },
   "ne": {
    "ui": {
-    "texts": 17455,
-    "bytes": 2639245
+    "texts": 17461,
+    "bytes": 2639601
    },
    "general": {
     "texts": 11484,
@@ -722,8 +722,8 @@
   },
   "tr": {
    "ui": {
-    "texts": 17455,
-    "bytes": 1609851
+    "texts": 17461,
+    "bytes": 1610084
    },
    "general": {
     "texts": 11484,
@@ -792,8 +792,8 @@
   },
   "tl": {
    "ui": {
-    "texts": 17455,
-    "bytes": 1684010
+    "texts": 17461,
+    "bytes": 1684237
    },
    "general": {
     "texts": 11484,
@@ -862,8 +862,8 @@
   },
   "prs": {
    "ui": {
-    "texts": 17455,
-    "bytes": 2013334
+    "texts": 17461,
+    "bytes": 2013626
    },
    "general": {
     "texts": 11484,
@@ -932,8 +932,8 @@
   },
   "ru": {
    "ui": {
-    "texts": 17455,
-    "bytes": 2176261
+    "texts": 17461,
+    "bytes": 2176563
    },
    "general": {
     "texts": 11484,
@@ -1002,8 +1002,8 @@
   },
   "ro": {
    "ui": {
-    "texts": 17455,
-    "bytes": 1627236
+    "texts": 17461,
+    "bytes": 1627486
    },
    "general": {
     "texts": 11484,
