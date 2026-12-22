@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16",
+ "version": "2026-12-22",
  "parts": [
   "ui",
   "general",
@@ -22,12 +22,12 @@
  "langs": {
   "uk": {
    "ui": {
-    "texts": 17896,
-    "bytes": 2206842
+    "texts": 19357,
+    "bytes": 2336161
    },
    "general": {
     "texts": 11484,
-    "bytes": 635787
+    "bytes": 635812
    },
    "restaurant": {
     "texts": 861,
@@ -39,7 +39,7 @@
    },
    "care": {
     "texts": 550,
-    "bytes": 43502
+    "bytes": 43493
    },
    "construction": {
     "texts": 608,
@@ -47,23 +47,23 @@
    },
    "nursing": {
     "texts": 560,
-    "bytes": 42182
+    "bytes": 42175
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 41060
+    "bytes": 41047
    },
    "hotel": {
     "texts": 389,
-    "bytes": 39008
+    "bytes": 39006
    },
    "shop": {
     "texts": 406,
-    "bytes": 41351
+    "bytes": 41334
    },
    "hair": {
     "texts": 352,
-    "bytes": 35310
+    "bytes": 35297
    },
    "warehouse": {
     "texts": 506,
@@ -71,7 +71,7 @@
    },
    "driver": {
     "texts": 476,
-    "bytes": 48829
+    "bytes": 48839
    },
    "mechanic": {
     "texts": 481,
@@ -83,7 +83,7 @@
    },
    "farm": {
     "texts": 345,
-    "bytes": 33592
+    "bytes": 33586
    },
    "office": {
     "texts": 353,
@@ -92,12 +92,12 @@
   },
   "pl": {
    "ui": {
-    "texts": 17896,
-    "bytes": 1673367
+    "texts": 19357,
+    "bytes": 1772310
    },
    "general": {
     "texts": 11484,
-    "bytes": 483777
+    "bytes": 483734
    },
    "restaurant": {
     "texts": 861,
@@ -105,11 +105,11 @@
    },
    "cleaning": {
     "texts": 551,
-    "bytes": 32683
+    "bytes": 32685
    },
    "care": {
     "texts": 550,
-    "bytes": 33164
+    "bytes": 33153
    },
    "construction": {
     "texts": 608,
@@ -117,23 +117,23 @@
    },
    "nursing": {
     "texts": 560,
-    "bytes": 31739
+    "bytes": 31719
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 31807
+    "bytes": 31802
    },
    "hotel": {
     "texts": 389,
-    "bytes": 29759
+    "bytes": 29764
    },
    "shop": {
     "texts": 406,
-    "bytes": 30625
+    "bytes": 30621
    },
    "hair": {
     "texts": 352,
-    "bytes": 26396
+    "bytes": 26403
    },
    "warehouse": {
     "texts": 506,
@@ -162,12 +162,12 @@
   },
   "ar": {
    "ui": {
-    "texts": 17896,
-    "bytes": 2014671
+    "texts": 19357,
+    "bytes": 2131375
    },
    "general": {
     "texts": 11484,
-    "bytes": 574546
+    "bytes": 574519
    },
    "restaurant": {
     "texts": 861,
@@ -179,7 +179,7 @@
    },
    "care": {
     "texts": 550,
-    "bytes": 38863
+    "bytes": 38864
    },
    "construction": {
     "texts": 608,
@@ -187,11 +187,11 @@
    },
    "nursing": {
     "texts": 560,
-    "bytes": 37058
+    "bytes": 37060
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 37991
+    "bytes": 37984
    },
    "hotel": {
     "texts": 389,
@@ -211,7 +211,7 @@
    },
    "driver": {
     "texts": 476,
-    "bytes": 44355
+    "bytes": 44353
    },
    "mechanic": {
     "texts": 481,
@@ -223,7 +223,7 @@
    },
    "farm": {
     "texts": 345,
-    "bytes": 30684
+    "bytes": 30673
    },
    "office": {
     "texts": 353,
@@ -232,12 +232,12 @@
   },
   "lt": {
    "ui": {
-    "texts": 17896,
-    "bytes": 1679703
+    "texts": 19357,
+    "bytes": 1780097
    },
    "general": {
     "texts": 11484,
-    "bytes": 480369
+    "bytes": 480354
    },
    "restaurant": {
     "texts": 861,
@@ -249,7 +249,7 @@
    },
    "care": {
     "texts": 550,
-    "bytes": 32510
+    "bytes": 32502
    },
    "construction": {
     "texts": 608,
@@ -257,23 +257,23 @@
    },
    "nursing": {
     "texts": 560,
-    "bytes": 30966
+    "bytes": 30960
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 31064
+    "bytes": 31056
    },
    "hotel": {
     "texts": 389,
-    "bytes": 29364
+    "bytes": 29366
    },
    "shop": {
     "texts": 406,
-    "bytes": 30386
+    "bytes": 30382
    },
    "hair": {
     "texts": 352,
-    "bytes": 26101
+    "bytes": 26099
    },
    "warehouse": {
     "texts": 506,
@@ -293,7 +293,7 @@
    },
    "farm": {
     "texts": 345,
-    "bytes": 24831
+    "bytes": 24824
    },
    "office": {
     "texts": 353,
@@ -302,12 +302,12 @@
   },
   "so": {
    "ui": {
-    "texts": 17896,
-    "bytes": 1685942
+    "texts": 19357,
+    "bytes": 1789705
    },
    "general": {
     "texts": 11484,
-    "bytes": 491971
+    "bytes": 491961
    },
    "restaurant": {
     "texts": 861,
@@ -315,11 +315,11 @@
    },
    "cleaning": {
     "texts": 551,
-    "bytes": 32741
+    "bytes": 32735
    },
    "care": {
     "texts": 550,
-    "bytes": 33554
+    "bytes": 33556
    },
    "construction": {
     "texts": 608,
@@ -327,11 +327,11 @@
    },
    "nursing": {
     "texts": 560,
-    "bytes": 32015
+    "bytes": 32017
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 32821
+    "bytes": 32819
    },
    "hotel": {
     "texts": 389,
@@ -343,7 +343,7 @@
    },
    "hair": {
     "texts": 352,
-    "bytes": 27351
+    "bytes": 27355
    },
    "warehouse": {
     "texts": 506,
@@ -351,7 +351,7 @@
    },
    "driver": {
     "texts": 476,
-    "bytes": 37842
+    "bytes": 37853
    },
    "mechanic": {
     "texts": 481,
@@ -363,7 +363,7 @@
    },
    "farm": {
     "texts": 345,
-    "bytes": 25945
+    "bytes": 25944
    },
    "office": {
     "texts": 353,
@@ -372,12 +372,12 @@
   },
   "ti": {
    "ui": {
-    "texts": 17896,
-    "bytes": 2182025
+    "texts": 19357,
+    "bytes": 2307282
    },
    "general": {
     "texts": 11484,
-    "bytes": 641712
+    "bytes": 641664
    },
    "restaurant": {
     "texts": 861,
@@ -385,11 +385,11 @@
    },
    "cleaning": {
     "texts": 551,
-    "bytes": 43194
+    "bytes": 43197
    },
    "care": {
     "texts": 550,
-    "bytes": 42020
+    "bytes": 42026
    },
    "construction": {
     "texts": 608,
@@ -397,23 +397,23 @@
    },
    "nursing": {
     "texts": 560,
-    "bytes": 41710
+    "bytes": 41716
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 41142
+    "bytes": 41125
    },
    "hotel": {
     "texts": 389,
-    "bytes": 38690
+    "bytes": 38684
    },
    "shop": {
     "texts": 406,
-    "bytes": 40603
+    "bytes": 40600
    },
    "hair": {
     "texts": 352,
-    "bytes": 34637
+    "bytes": 34640
    },
    "warehouse": {
     "texts": 506,
@@ -421,7 +421,7 @@
    },
    "driver": {
     "texts": 476,
-    "bytes": 49631
+    "bytes": 49612
    },
    "mechanic": {
     "texts": 481,
@@ -433,7 +433,7 @@
    },
    "farm": {
     "texts": 345,
-    "bytes": 33321
+    "bytes": 33314
    },
    "office": {
     "texts": 353,
@@ -442,12 +442,12 @@
   },
   "am": {
    "ui": {
-    "texts": 17896,
-    "bytes": 2129929
+    "texts": 19357,
+    "bytes": 2258502
    },
    "general": {
     "texts": 11484,
-    "bytes": 604871
+    "bytes": 604886
    },
    "restaurant": {
     "texts": 861,
@@ -455,11 +455,11 @@
    },
    "cleaning": {
     "texts": 551,
-    "bytes": 40901
+    "bytes": 40904
    },
    "care": {
     "texts": 550,
-    "bytes": 41118
+    "bytes": 41117
    },
    "construction": {
     "texts": 608,
@@ -467,11 +467,11 @@
    },
    "nursing": {
     "texts": 560,
-    "bytes": 39059
+    "bytes": 39060
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 40111
+    "bytes": 40117
    },
    "hotel": {
     "texts": 389,
@@ -479,11 +479,11 @@
    },
    "shop": {
     "texts": 406,
-    "bytes": 39080
+    "bytes": 39083
    },
    "hair": {
     "texts": 352,
-    "bytes": 33675
+    "bytes": 33688
    },
    "warehouse": {
     "texts": 506,
@@ -491,7 +491,7 @@
    },
    "driver": {
     "texts": 476,
-    "bytes": 47189
+    "bytes": 47176
    },
    "mechanic": {
     "texts": 481,
@@ -503,7 +503,7 @@
    },
    "farm": {
     "texts": 345,
-    "bytes": 32520
+    "bytes": 32525
    },
    "office": {
     "texts": 353,
@@ -512,12 +512,12 @@
   },
   "ur": {
    "ui": {
-    "texts": 17896,
-    "bytes": 2116642
+    "texts": 19357,
+    "bytes": 2244005
    },
    "general": {
     "texts": 11484,
-    "bytes": 609566
+    "bytes": 609545
    },
    "restaurant": {
     "texts": 861,
@@ -529,7 +529,7 @@
    },
    "care": {
     "texts": 550,
-    "bytes": 42528
+    "bytes": 42517
    },
    "construction": {
     "texts": 608,
@@ -537,11 +537,11 @@
    },
    "nursing": {
     "texts": 560,
-    "bytes": 38822
+    "bytes": 38795
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 40827
+    "bytes": 40818
    },
    "hotel": {
     "texts": 389,
@@ -553,7 +553,7 @@
    },
    "hair": {
     "texts": 352,
-    "bytes": 34476
+    "bytes": 34446
    },
    "warehouse": {
     "texts": 506,
@@ -561,7 +561,7 @@
    },
    "driver": {
     "texts": 476,
-    "bytes": 47580
+    "bytes": 47571
    },
    "mechanic": {
     "texts": 481,
@@ -573,7 +573,7 @@
    },
    "farm": {
     "texts": 345,
-    "bytes": 32953
+    "bytes": 32942
    },
    "office": {
     "texts": 353,
@@ -582,12 +582,12 @@
   },
   "hi": {
    "ui": {
-    "texts": 17896,
-    "bytes": 2765075
+    "texts": 19357,
+    "bytes": 2927349
    },
    "general": {
     "texts": 11484,
-    "bytes": 785054
+    "bytes": 785042
    },
    "restaurant": {
     "texts": 861,
@@ -595,11 +595,11 @@
    },
    "cleaning": {
     "texts": 551,
-    "bytes": 52868
+    "bytes": 52871
    },
    "care": {
     "texts": 550,
-    "bytes": 54271
+    "bytes": 54245
    },
    "construction": {
     "texts": 608,
@@ -607,11 +607,11 @@
    },
    "nursing": {
     "texts": 560,
-    "bytes": 50208
+    "bytes": 50217
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 53799
+    "bytes": 53791
    },
    "hotel": {
     "texts": 389,
@@ -623,7 +623,7 @@
    },
    "hair": {
     "texts": 352,
-    "bytes": 45346
+    "bytes": 45340
    },
    "warehouse": {
     "texts": 506,
@@ -631,7 +631,7 @@
    },
    "driver": {
     "texts": 476,
-    "bytes": 61826
+    "bytes": 61807
    },
    "mechanic": {
     "texts": 481,
@@ -643,7 +643,7 @@
    },
    "farm": {
     "texts": 345,
-    "bytes": 42606
+    "bytes": 42594
    },
    "office": {
     "texts": 353,
@@ -652,12 +652,12 @@
   },
   "ne": {
    "ui": {
-    "texts": 17896,
-    "bytes": 2753267
+    "texts": 19357,
+    "bytes": 2921137
    },
    "general": {
     "texts": 11484,
-    "bytes": 766046
+    "bytes": 766130
    },
    "restaurant": {
     "texts": 861,
@@ -669,7 +669,7 @@
    },
    "care": {
     "texts": 550,
-    "bytes": 57687
+    "bytes": 57637
    },
    "construction": {
     "texts": 608,
@@ -681,19 +681,19 @@
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 53263
+    "bytes": 53235
    },
    "hotel": {
     "texts": 389,
-    "bytes": 48332
+    "bytes": 48325
    },
    "shop": {
     "texts": 406,
-    "bytes": 50534
+    "bytes": 50527
    },
    "hair": {
     "texts": 352,
-    "bytes": 44084
+    "bytes": 44043
    },
    "warehouse": {
     "texts": 506,
@@ -701,7 +701,7 @@
    },
    "driver": {
     "texts": 476,
-    "bytes": 59347
+    "bytes": 59358
    },
    "mechanic": {
     "texts": 481,
@@ -713,7 +713,7 @@
    },
    "farm": {
     "texts": 345,
-    "bytes": 40750
+    "bytes": 40731
    },
    "office": {
     "texts": 353,
@@ -722,12 +722,12 @@
   },
   "tr": {
    "ui": {
-    "texts": 17896,
-    "bytes": 1676113
+    "texts": 19357,
+    "bytes": 1775323
    },
    "general": {
     "texts": 11484,
-    "bytes": 475893
+    "bytes": 475873
    },
    "restaurant": {
     "texts": 861,
@@ -735,11 +735,11 @@
    },
    "cleaning": {
     "texts": 551,
-    "bytes": 31953
+    "bytes": 31950
    },
    "care": {
     "texts": 550,
-    "bytes": 32403
+    "bytes": 32392
    },
    "construction": {
     "texts": 608,
@@ -747,11 +747,11 @@
    },
    "nursing": {
     "texts": 560,
-    "bytes": 30509
+    "bytes": 30507
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 31882
+    "bytes": 31871
    },
    "hotel": {
     "texts": 389,
@@ -759,11 +759,11 @@
    },
    "shop": {
     "texts": 406,
-    "bytes": 30657
+    "bytes": 30652
    },
    "hair": {
     "texts": 352,
-    "bytes": 26351
+    "bytes": 26354
    },
    "warehouse": {
     "texts": 506,
@@ -783,7 +783,7 @@
    },
    "farm": {
     "texts": 345,
-    "bytes": 25185
+    "bytes": 25179
    },
    "office": {
     "texts": 353,
@@ -792,12 +792,12 @@
   },
   "tl": {
    "ui": {
-    "texts": 17896,
-    "bytes": 1751204
+    "texts": 19357,
+    "bytes": 1854168
    },
    "general": {
     "texts": 11484,
-    "bytes": 501339
+    "bytes": 501372
    },
    "restaurant": {
     "texts": 861,
@@ -805,11 +805,11 @@
    },
    "cleaning": {
     "texts": 551,
-    "bytes": 33594
+    "bytes": 33590
    },
    "care": {
     "texts": 550,
-    "bytes": 34078
+    "bytes": 34079
    },
    "construction": {
     "texts": 608,
@@ -817,23 +817,23 @@
    },
    "nursing": {
     "texts": 560,
-    "bytes": 32234
+    "bytes": 32237
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 33913
+    "bytes": 33909
    },
    "hotel": {
     "texts": 389,
-    "bytes": 30960
+    "bytes": 30963
    },
    "shop": {
     "texts": 406,
-    "bytes": 32656
+    "bytes": 32663
    },
    "hair": {
     "texts": 352,
-    "bytes": 28154
+    "bytes": 28150
    },
    "warehouse": {
     "texts": 506,
@@ -841,7 +841,7 @@
    },
    "driver": {
     "texts": 476,
-    "bytes": 38409
+    "bytes": 38407
    },
    "mechanic": {
     "texts": 481,
@@ -853,7 +853,7 @@
    },
    "farm": {
     "texts": 345,
-    "bytes": 26932
+    "bytes": 26927
    },
    "office": {
     "texts": 353,
@@ -862,12 +862,12 @@
   },
   "prs": {
    "ui": {
-    "texts": 17896,
-    "bytes": 2097590
+    "texts": 19357,
+    "bytes": 2221643
    },
    "general": {
     "texts": 11484,
-    "bytes": 592938
+    "bytes": 592834
    },
    "restaurant": {
     "texts": 861,
@@ -875,11 +875,11 @@
    },
    "cleaning": {
     "texts": 551,
-    "bytes": 40694
+    "bytes": 40691
    },
    "care": {
     "texts": 550,
-    "bytes": 41184
+    "bytes": 41126
    },
    "construction": {
     "texts": 608,
@@ -887,23 +887,23 @@
    },
    "nursing": {
     "texts": 560,
-    "bytes": 37810
+    "bytes": 37820
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 40791
+    "bytes": 40763
    },
    "hotel": {
     "texts": 389,
-    "bytes": 37635
+    "bytes": 37644
    },
    "shop": {
     "texts": 406,
-    "bytes": 39500
+    "bytes": 39481
    },
    "hair": {
     "texts": 352,
-    "bytes": 34039
+    "bytes": 34002
    },
    "warehouse": {
     "texts": 506,
@@ -923,7 +923,7 @@
    },
    "farm": {
     "texts": 345,
-    "bytes": 32040
+    "bytes": 32027
    },
    "office": {
     "texts": 353,
@@ -932,12 +932,12 @@
   },
   "ru": {
    "ui": {
-    "texts": 17896,
-    "bytes": 2266109
+    "texts": 19357,
+    "bytes": 2396551
    },
    "general": {
     "texts": 11484,
-    "bytes": 651034
+    "bytes": 650975
    },
    "restaurant": {
     "texts": 861,
@@ -949,7 +949,7 @@
    },
    "care": {
     "texts": 550,
-    "bytes": 43662
+    "bytes": 43655
    },
    "construction": {
     "texts": 608,
@@ -957,23 +957,23 @@
    },
    "nursing": {
     "texts": 560,
-    "bytes": 42799
+    "bytes": 42794
    },
    "kindergarten": {
     "texts": 403,
-    "bytes": 42694
+    "bytes": 42685
    },
    "hotel": {
     "texts": 389,
-    "bytes": 40130
+    "bytes": 40135
    },
    "shop": {
     "texts": 406,
-    "bytes": 42118
+    "bytes": 42101
    },
    "hair": {
     "texts": 352,
-    "bytes": 36076
+    "bytes": 36050
    },
    "warehouse": {
     "texts": 506,
@@ -993,7 +993,7 @@
    },
    "farm": {
     "texts": 345,
-    "bytes": 34591
+    "bytes": 34576
    },
    "office": {
     "texts": 353,
@@ -1002,12 +1002,12 @@
   },
   "ro": {
    "ui": {
-    "texts": 17896,
-    "bytes": 1693881
+    "texts": 19357,
+    "bytes": 1792950
    },
    "general": {
     "texts": 11484,
-    "bytes": 482218
+    "bytes": 482200
    },
    "restaurant": {
     "texts": 861,
@@ -1015,7 +1015,7 @@
    },
    "cleaning": {
     "texts": 551,
-    "bytes": 32584
+    "bytes": 32583
    },
    "care": {
     "texts": 550,
@@ -1027,7 +1027,7 @@
    },
    "nursing": {
     "texts": 560,
-    "bytes": 31586
+    "bytes": 31590
    },
    "kindergarten": {
     "texts": 403,
@@ -1035,15 +1035,15 @@
    },
    "hotel": {
     "texts": 389,
-    "bytes": 29459
+    "bytes": 29463
    },
    "shop": {
     "texts": 406,
-    "bytes": 30747
+    "bytes": 30748
    },
    "hair": {
     "texts": 352,
-    "bytes": 26598
+    "bytes": 26599
    },
    "warehouse": {
     "texts": 506,
@@ -1051,7 +1051,7 @@
    },
    "driver": {
     "texts": 476,
-    "bytes": 37125
+    "bytes": 37114
    },
    "mechanic": {
     "texts": 481,
@@ -1063,7 +1063,7 @@
    },
    "farm": {
     "texts": 345,
-    "bytes": 25227
+    "bytes": 25224
    },
    "office": {
     "texts": 353,
