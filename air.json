@@ -74,7 +74,9 @@
     "factory": false,
     "farm": false,
     "office": false,
-    "general": true
+    "general": true,
+    "student": true,
+    "other": true
   },
   "help": {
     "words1000": "Learn: 3,000 words",
