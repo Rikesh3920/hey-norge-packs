@@ -144,5 +144,7 @@
     "reportMistake": "The Report a mistake link on every page and the flag on words (add your form address in src/report.ts first)",
     "aiPartner": "Update 43: AI conversation partner (needs your server, see server/README.md)",
     "neuralAudio": "High-quality Norwegian voice (Google Chirp 3 HD) through your server: set TTS_KEY on the server, extra.ttsUrl in app.config.js, and npx expo install expo-audio + a new build (see server/README.md). Falls back to the phone voice."
-  }
+  },
+  "testers_help": "Tester codes: npm run tester -- YOUR-CODE prints a scrambled code. Put it under \"testers\" with what it opens, for example \"6a52...\": { \"name\": \"Somali builders\", \"languages\": [\"so\"], \"jobs\": [\"construction\"], \"features\": [\"newLayout\"] }. \"all\": true opens everything (for you). Send the code itself to your testers; they type it in Me > Settings > Tester code. Only their phone changes. Delete the line to stop it.",
+  "testers": {}
 }

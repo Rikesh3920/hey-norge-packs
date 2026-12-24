@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24T21:37",
+ "version": "2026-12-24T23:28",
  "parts": [
   "ui",
   "general",
@@ -24,8 +24,8 @@
  "langs": {
   "uk": {
    "ui": {
-    "texts": 25540,
-    "bytes": 3143680
+    "texts": 25545,
+    "bytes": 3144250
    },
    "general": {
     "texts": 11483,
@@ -102,8 +102,8 @@
   },
   "pl": {
    "ui": {
-    "texts": 25540,
-    "bytes": 2385219
+    "texts": 25545,
+    "bytes": 2385626
    },
    "general": {
     "texts": 11483,
@@ -180,8 +180,8 @@
   },
   "ar": {
    "ui": {
-    "texts": 25540,
-    "bytes": 2842724
+    "texts": 25545,
+    "bytes": 2843208
    },
    "general": {
     "texts": 11483,
@@ -258,8 +258,8 @@
   },
   "lt": {
    "ui": {
-    "texts": 25540,
-    "bytes": 2392824
+    "texts": 25545,
+    "bytes": 2393256
    },
    "general": {
     "texts": 11483,
@@ -336,8 +336,8 @@
   },
   "so": {
    "ui": {
-    "texts": 25540,
-    "bytes": 2427234
+    "texts": 25545,
+    "bytes": 2427661
    },
    "general": {
     "texts": 11483,
@@ -414,8 +414,8 @@
   },
   "ti": {
    "ui": {
-    "texts": 25540,
-    "bytes": 3067162
+    "texts": 25545,
+    "bytes": 3067687
    },
    "general": {
     "texts": 11483,
@@ -492,8 +492,8 @@
   },
   "am": {
    "ui": {
-    "texts": 25540,
-    "bytes": 3057759
+    "texts": 25545,
+    "bytes": 3058265
    },
    "general": {
     "texts": 11483,
@@ -570,8 +570,8 @@
   },
   "ur": {
    "ui": {
-    "texts": 25540,
-    "bytes": 3033518
+    "texts": 25545,
+    "bytes": 3034059
    },
    "general": {
     "texts": 11483,
@@ -648,8 +648,8 @@
   },
   "hi": {
    "ui": {
-    "texts": 25540,
-    "bytes": 3909170
+    "texts": 25545,
+    "bytes": 3909889
    },
    "general": {
     "texts": 11483,
@@ -726,8 +726,8 @@
   },
   "ne": {
    "ui": {
-    "texts": 25540,
-    "bytes": 3937834
+    "texts": 25545,
+    "bytes": 3938552
    },
    "general": {
     "texts": 11483,
@@ -804,8 +804,8 @@
   },
   "tr": {
    "ui": {
-    "texts": 25540,
-    "bytes": 2387303
+    "texts": 25545,
+    "bytes": 2387707
    },
    "general": {
     "texts": 11483,
@@ -882,8 +882,8 @@
   },
   "tl": {
    "ui": {
-    "texts": 25540,
-    "bytes": 2497601
+    "texts": 25545,
+    "bytes": 2498031
    },
    "general": {
     "texts": 11483,
@@ -960,8 +960,8 @@
   },
   "prs": {
    "ui": {
-    "texts": 25540,
-    "bytes": 2983575
+    "texts": 25545,
+    "bytes": 2984134
    },
    "general": {
     "texts": 11483,
@@ -1038,8 +1038,8 @@
   },
   "ru": {
    "ui": {
-    "texts": 25540,
-    "bytes": 3213496
+    "texts": 25545,
+    "bytes": 3214073
    },
    "general": {
     "texts": 11483,
@@ -1116,8 +1116,8 @@
   },
   "ro": {
    "ui": {
-    "texts": 25540,
-    "bytes": 2412214
+    "texts": 25545,
+    "bytes": 2412649
    },
    "general": {
     "texts": 11483,
