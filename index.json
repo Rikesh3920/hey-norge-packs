@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24T12:23",
+ "version": "2026-12-24T19:12",
  "parts": [
   "ui",
   "general",
@@ -24,12 +24,12 @@
  "langs": {
   "uk": {
    "ui": {
-    "texts": 25086,
-    "bytes": 3076910
+    "texts": 25437,
+    "bytes": 3120766
    },
    "general": {
     "texts": 11483,
-    "bytes": 652092
+    "bytes": 652102
    },
    "restaurant": {
     "texts": 861,
@@ -102,8 +102,8 @@
   },
   "pl": {
    "ui": {
-    "texts": 25086,
-    "bytes": 2337333
+    "texts": 25437,
+    "bytes": 2368049
    },
    "general": {
     "texts": 11483,
@@ -180,8 +180,8 @@
   },
   "ar": {
    "ui": {
-    "texts": 25086,
-    "bytes": 2783332
+    "texts": 25437,
+    "bytes": 2822307
    },
    "general": {
     "texts": 11483,
@@ -258,12 +258,12 @@
   },
   "lt": {
    "ui": {
-    "texts": 25086,
-    "bytes": 2343452
+    "texts": 25437,
+    "bytes": 2375829
    },
    "general": {
     "texts": 11483,
-    "bytes": 490610
+    "bytes": 490612
    },
    "restaurant": {
     "texts": 861,
@@ -336,8 +336,8 @@
   },
   "so": {
    "ui": {
-    "texts": 25086,
-    "bytes": 2378401
+    "texts": 25437,
+    "bytes": 2410010
    },
    "general": {
     "texts": 11483,
@@ -414,8 +414,8 @@
   },
   "ti": {
    "ui": {
-    "texts": 25086,
-    "bytes": 3003827
+    "texts": 25437,
+    "bytes": 3045457
    },
    "general": {
     "texts": 11483,
@@ -492,16 +492,16 @@
   },
   "am": {
    "ui": {
-    "texts": 25086,
-    "bytes": 2995473
+    "texts": 25437,
+    "bytes": 3036065
    },
    "general": {
     "texts": 11483,
-    "bytes": 619271
+    "bytes": 619239
    },
    "restaurant": {
     "texts": 861,
-    "bytes": 60766
+    "bytes": 60756
    },
    "cleaning": {
     "texts": 551,
@@ -529,7 +529,7 @@
    },
    "shop": {
     "texts": 406,
-    "bytes": 39763
+    "bytes": 39757
    },
    "hair": {
     "texts": 352,
@@ -537,11 +537,11 @@
    },
    "warehouse": {
     "texts": 506,
-    "bytes": 50963
+    "bytes": 50956
    },
    "driver": {
     "texts": 476,
-    "bytes": 47793
+    "bytes": 47783
    },
    "mechanic": {
     "texts": 481,
@@ -549,7 +549,7 @@
    },
    "factory": {
     "texts": 409,
-    "bytes": 40541
+    "bytes": 40527
    },
    "farm": {
     "texts": 345,
@@ -570,8 +570,8 @@
   },
   "ur": {
    "ui": {
-    "texts": 25086,
-    "bytes": 2970155
+    "texts": 25437,
+    "bytes": 3012083
    },
    "general": {
     "texts": 11483,
@@ -648,8 +648,8 @@
   },
   "hi": {
    "ui": {
-    "texts": 25086,
-    "bytes": 3826437
+    "texts": 25437,
+    "bytes": 3880232
    },
    "general": {
     "texts": 11483,
@@ -726,8 +726,8 @@
   },
   "ne": {
    "ui": {
-    "texts": 25086,
-    "bytes": 3859020
+    "texts": 25437,
+    "bytes": 3909206
    },
    "general": {
     "texts": 11483,
@@ -747,7 +747,7 @@
    },
    "construction": {
     "texts": 608,
-    "bytes": 52032
+    "bytes": 52075
    },
    "nursing": {
     "texts": 560,
@@ -775,7 +775,7 @@
    },
    "driver": {
     "texts": 476,
-    "bytes": 60795
+    "bytes": 60798
    },
    "mechanic": {
     "texts": 481,
@@ -804,8 +804,8 @@
   },
   "tr": {
    "ui": {
-    "texts": 25086,
-    "bytes": 2337579
+    "texts": 25437,
+    "bytes": 2370067
    },
    "general": {
     "texts": 11483,
@@ -882,12 +882,12 @@
   },
   "tl": {
    "ui": {
-    "texts": 25086,
-    "bytes": 2445868
+    "texts": 25437,
+    "bytes": 2479498
    },
    "general": {
     "texts": 11483,
-    "bytes": 506198
+    "bytes": 506227
    },
    "restaurant": {
     "texts": 861,
@@ -960,12 +960,12 @@
   },
   "prs": {
    "ui": {
-    "texts": 25086,
-    "bytes": 2920485
+    "texts": 25437,
+    "bytes": 2962254
    },
    "general": {
     "texts": 11483,
-    "bytes": 601389
+    "bytes": 601398
    },
    "restaurant": {
     "texts": 861,
@@ -1038,8 +1038,8 @@
   },
   "ru": {
    "ui": {
-    "texts": 25086,
-    "bytes": 3144457
+    "texts": 25437,
+    "bytes": 3189701
    },
    "general": {
     "texts": 11483,
@@ -1116,12 +1116,12 @@
   },
   "ro": {
    "ui": {
-    "texts": 25086,
-    "bytes": 2361851
+    "texts": 25437,
+    "bytes": 2394674
    },
    "general": {
     "texts": 11483,
-    "bytes": 491337
+    "bytes": 491339
    },
    "restaurant": {
     "texts": 861,
