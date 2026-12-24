@@ -141,8 +141,8 @@
     "general": "Job: Working life (words for any workplace)",
     "newLayout": "Update 43: Today becomes the level map with your animal, dropdowns in the form, one Start button",
     "packsCdn": "Update 43: download packs through jsDelivr (faster for many users)",
-    "reportMistake": "Update 43: the Report a mistake flag (add your form address in src/report.ts first)",
+    "reportMistake": "The Report a mistake link on every page and the flag on words (add your form address in src/report.ts first)",
     "aiPartner": "Update 43: AI conversation partner (needs your server, see server/README.md)",
-    "neuralAudio": "Update 43: recorded neural-voice audio from the packs (make it with scripts/make-audio.mjs)"
+    "neuralAudio": "High-quality Norwegian voice (Google Chirp 3 HD) through your server: set TTS_KEY on the server, extra.ttsUrl in app.config.js, and npx expo install expo-audio + a new build (see server/README.md). Falls back to the phone voice."
   }
 }
