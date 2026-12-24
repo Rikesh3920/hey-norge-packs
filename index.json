@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24T20:02",
+ "version": "2026-12-24T20:31",
  "parts": [
   "ui",
   "general",
@@ -337,7 +337,7 @@
   "so": {
    "ui": {
     "texts": 25540,
-    "bytes": 2427229
+    "bytes": 2427234
    },
    "general": {
     "texts": 11483,
@@ -493,7 +493,7 @@
   "am": {
    "ui": {
     "texts": 25540,
-    "bytes": 3057789
+    "bytes": 3057759
    },
    "general": {
     "texts": 11483,
